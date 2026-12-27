@@ -1,0 +1,70 @@
+{
+  "item": {
+    "id": "kernelsu",
+    "restype": "canopus",
+    "name": "KernelSU",
+    "description": "KernelSU 原生模块（v4.3.0），作者：开心包｜QQ群 653081069\n支持机型：小米手环 11、小米手环 10 Pro\n\n· 小米手环 11 适配固件：4.100.155 / 4.100.179 / 4.100.188（版本 4.3.0 / 430）\n· 小米手环 10 Pro 适配固件：3.101.036 / 3.101.043（版本 4.3.0 / 43）\n\n功能：\n· 首页总览：工作状态、管理器版本、内核版本、设备型号、系统指纹、固件版本、运行模式、SELinux 状态、Seccomp 状态\n· Root 管理：一键安装 Root、一键卸载 Root（确认后真实卸载并重启）\n· 模块管理：集成亮度管家、电池管家、模块仓库\n· 开发者模式：图标植入、图标显示切换、导出仓库索引、内置 MT 管理器\n· 设置页：全套 KernelSU 开关，卸载 Root 与关于入口\n\n说明：本模块为 Canopus 原生模块，不修改或刷写固件，安装后在模块内读写系统状态、Root 授权与模块开关配置，卸载即恢复。最低管理器版本要求：0.1.0。",
+    "preview": [
+      "media/01-首页.png",
+      "media/02-首页入口.png",
+      "media/03-模块管理.png",
+      "media/04-设置.png"
+    ],
+    "icon": "media/KernelSU-图标-500x500.png",
+    "cover": "media/6dc1989d-55d6-4c13-a1ed-268a0c0f2c8e.png",
+    "author": [
+      {
+        "name": "lph",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "4.3.0",
+      "file_name": "downloads/kernelsu-4.3.0.canopus",
+      "versionCode": 430,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188"
+        ]
+      }
+    },
+    "xmb11nfc": {
+      "version": "4.3.0",
+      "file_name": "downloads/kernelsu-4.3.0.canopus",
+      "versionCode": 430,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.139",
+          "xiaomi-band-11-4.100.155",
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188"
+        ]
+      }
+    },
+    "xmb10p": {
+      "version": "4.3.0",
+      "file_name": "downloads/kernelsu-4.3.0-手环10Pro.canopus",
+      "versionCode": 43,
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.036",
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
+    }
+  },
+  "ext": {
+    "canopusManager": {
+      "minVersion": "0.1.0"
+    }
+  }
+}
